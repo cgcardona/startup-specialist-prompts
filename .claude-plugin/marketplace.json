@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "startup-specialist-prompts",
+  "description": "130+ startup specialist cognitive architectures with multi-agent orchestration",
+  "owner": {
+    "name": "whey-cool"
+  },
+  "plugins": [
+    {
+      "name": "startup-hive",
+      "description": "Multi-agent orchestration layer for 130+ startup specialist cognitive architectures. Composes specialist teams, decomposes multi-domain challenges, and synthesizes parallel expert outputs into cohesive deliverables.",
+      "version": "1.0.0",
+      "source": "./startup-hive",
+      "category": "development"
+    }
+  ]
+}
