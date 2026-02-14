@@ -1,0 +1,24 @@
+{
+  "name": "startup-specialist-prompts",
+  "version": "1.0.0",
+  "description": "This repository contains meticulously crafted role prompts designed for modern startups across all industries. Each specialist embodies a complete cognitive architecture with professional persona, methodological frameworks, and domain expertise optimized for startup environments and rapid growth scenarios.",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cgcardona/startup-specialist-prompts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cgcardona/startup-specialist-prompts/issues"
+  },
+  "homepage": "https://github.com/cgcardona/startup-specialist-prompts#readme",
+  "devDependencies": {
+    "vitest": "^4.0.18"
+  }
+}
