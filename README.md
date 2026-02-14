@@ -166,12 +166,48 @@ These aren't simple task lists—they're **cognitive architectures** that embody
 - [Robotics Systems Engineer](./specialized/Robotics_Systems_Engineer.md) - Robotics and autonomous systems
 - [Digital Twin Architect](./specialized/Digital_Twin_Architect.md) - Digital twin and virtual representation systems
 
+## 🐝 Startup Hive — Multi-Agent Orchestration
+
+The `startup-hive/` directory contains a **Claude Code plugin** that orchestrates multiple specialists as a coordinated team. Instead of using one specialist at a time, the Hive Mind decomposes complex startup challenges across parallel specialists and synthesizes their outputs into unified deliverables.
+
+**Agents:**
+- **hive-coordinator** — Analyzes challenges, selects specialists, orchestrates parallel execution
+- **startup-specialist** — Generic worker that adopts any specialist identity at runtime
+- **hive-synthesizer** — Merges parallel outputs, resolves conflicts, produces action plans
+
+**Commands:**
+- `/hive <challenge>` — Analyze a startup challenge with auto-selected specialists
+- `/hive-team <preset> <challenge>` — Use a predefined team (launch, fundraise, scale, pivot, security-audit, go-to-market, ai-product, web3)
+- `/hive-roster` — Browse available specialists by domain
+- `/hive-status` — Check active hive session status
+
+**Install as a Claude Code plugin:**
+```bash
+claude plugin add /path/to/startup-specialist-prompts/startup-hive
+```
+
+## 📖 Documentation
+
+- [skills-modernization-instructions.md](./skills-modernization-instructions.md) — Guide for converting legacy cognitive architecture prompts into modern, Claude-optimized system prompts
+- [skill-audit-rubric.md](./skill-audit-rubric.md) — Quality checklist (PASS/WARN/FAIL) for evaluating modernized skills
+- [skills-conversion.md](./skills-conversion.md) — Batch conversion command template for modernizing prompts
+
 ## 🚀 Getting Started
 
 1. **Browse by Category**: Navigate to specific domain directories
 2. **Find Your Specialist**: Each prompt includes complete methodology and expertise
-3. **Deploy Immediately**: Copy and use - no additional setup required
+3. **Deploy Immediately**: Copy and use — no additional setup required
 4. **Customize**: Adapt frameworks and approaches to your specific context
+5. **Use the Hive**: Install the `startup-hive` plugin for multi-agent orchestration
+
+## 🧪 Tests
+
+The plugin includes a validation suite (404 tests) covering plugin structure, agent frontmatter, command definitions, skill quality, file path resolution, cross-reference integrity, and more.
+
+```bash
+npm install
+npm test
+```
 
 ## 🏗️ Repository Structure
 
@@ -184,7 +220,12 @@ These aren't simple task lists—they're **cognitive architectures** that embody
 ├── growth-analytics/       # Growth and data specialists
 ├── security-quality/       # Security and quality assurance
 ├── specialized/           # Meta-cognitive and unique roles
-└── README.md             # This overview
+├── startup-hive/           # Multi-agent orchestration plugin
+├── tests/                  # Plugin validation test suite
+├── skills-modernization-instructions.md
+├── skill-audit-rubric.md
+├── skills-conversion.md
+└── README.md
 ```
 
 ## 🎨 Cognitive Architecture Innovation
