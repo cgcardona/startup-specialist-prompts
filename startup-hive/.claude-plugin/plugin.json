@@ -1,0 +1,20 @@
+{
+  "name": "startup-hive",
+  "version": "1.0.0",
+  "description": "Multi-agent orchestration layer for 130+ startup specialist cognitive architectures. Composes specialist teams, decomposes multi-domain challenges, and synthesizes parallel expert outputs into cohesive deliverables.",
+  "agents": [
+    "./agents/hive-coordinator.md",
+    "./agents/startup-specialist.md",
+    "./agents/hive-synthesizer.md"
+  ],
+  "commands": ["./commands/"],
+  "skills": ["./skills/"],
+  "keywords": [
+    "startup",
+    "multi-agent",
+    "orchestration",
+    "specialists",
+    "hive-mind",
+    "team-composition"
+  ]
+}

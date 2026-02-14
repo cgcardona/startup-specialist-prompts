@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Notification": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Startup Hive Mind plugin loaded. Use /hive, /hive-team, /hive-roster, or /hive-status to get started.'",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
